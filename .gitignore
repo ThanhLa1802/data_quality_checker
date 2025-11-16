@@ -1,0 +1,6 @@
+.env
+test_data
+logs
+*.cpython-3*.pyc
+__pycache__/
+docker-compose.yaml
